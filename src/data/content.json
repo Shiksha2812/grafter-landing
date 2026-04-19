@@ -1,0 +1,57 @@
+
+{
+  "hero": {
+    "headlinePrefix": "Looking for a new",
+    "headlineGradient": "technology provider?",
+    "subheadlinePrefix": "Explore our",
+    "subheadlineHighlight": "success stories",
+    "subheadlineSuffix": " to see how businesses like yours have transformed with Grafterr's technology.",
+    "cta": "Learn More"
+  },
+
+  "featuresSection": {
+     "titlePrefix": "More ways",
+    "titleHighlight": "Grafterr",
+    "titleSuffix": "can help you grow your business",
+    "subtitle": "An award-winning, end-to-end restaurant technology & payments platform, designed to streamline food service and automate complex venue operations",
+
+    "products": [
+      {
+        "title": "Point of Sale",
+        "image": "/images/sale.png"
+      },
+      {
+        "title": "Self Service",
+        "image": "/images/self.png"
+      },
+      {
+        "title": "Kitchen Management",
+        "image": "/images/kitchen.png"
+      },
+      {
+        "title": "Point of Sale",
+        "image": "/images/sale.png"
+      },
+      {
+        "title": "Self Service",
+        "image": "/images/self.png"
+      },
+      {
+        "title": "Kitchen Management",
+        "image": "/images/kitchen.png"
+      },
+      {
+        "title": "Point of Sale",
+        "image": "/images/sale.png"
+      },
+      {
+        "title": "Self Service",
+        "image": "/images/self.png"
+      },
+      {
+        "title": "Kitchen Management",
+        "image": "/images/kitchen.png"
+      }
+    ]
+  }
+}
